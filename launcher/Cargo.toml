@@ -1,0 +1,16 @@
+[package]
+name = "fable3-launcher"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "Fable3Launcher"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

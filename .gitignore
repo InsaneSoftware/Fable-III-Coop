@@ -1,0 +1,21 @@
+# Build output and intermediates
+/build/
+/f3server/target/
+/launcher/target/
+/bin/*.pdb
+/bin/*.ilk
+/bin/*.exp
+/bin/*.lib
+
+# Per-PC and personal data
+/launcher.ini
+/profile/
+/backup/
+/logs/
+
+# ReShade: downloads, shader cache, log and the preset the launcher rewrites on Play
+/reshade/_download/
+/reshade/cache/
+/reshade/ReShade.log
+/reshade/Launcher.ini
+/reshade/screenshots/

@@ -1,0 +1,11 @@
+[package]
+name = "f3server"
+version = "0.1.0"
+edition = "2021"
+description = "Co-op directory and relay server for the Fable III launcher (f3xlive)"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
+strip = true
